@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+
+{% block title %}Home | Course Enrollment{% endblock %}
+
+{% block content %}
+<div class="text-center mt-5">
+    <h1>Welcome to the Course Enrollment Page!</h1>
+    <p class="lead">Choose your desired course and start learning today.</p>
+    <a href="{{ url_for('enroll') }}" class="btn btn-primary">Enroll Now</a>
+</div>
+{% endblock %}
